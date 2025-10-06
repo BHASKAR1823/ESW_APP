@@ -1,0 +1,5 @@
+# ninja log v5
+0	734	1759425945314848932	CMakeFiles/chatapp.dir/PromptHandler.cpp.o	67095a240dada590
+3	788	1759425945373509029	CMakeFiles/chatapp.dir/GenieLib.cpp.o	4af3bebaea68712
+1	1521	1759425946097098076	CMakeFiles/chatapp.dir/GenieWrapper.cpp.o	f85c49444245938c
+1522	1654	1759425946237933287	/Users/kausheyaroy/Downloads/quic_android/ChatApp/build/intermediates/cxx/Debug/51n5h1p1/obj/arm64-v8a/libchatapp.so	1ad13750ad74d760

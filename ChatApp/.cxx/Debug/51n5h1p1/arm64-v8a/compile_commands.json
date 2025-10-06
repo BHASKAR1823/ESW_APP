@@ -1,0 +1,17 @@
+[
+{
+  "directory": "/Users/kausheyaroy/Downloads/quic_android/ChatApp/.cxx/Debug/51n5h1p1/arm64-v8a",
+  "command": "/Users/kausheyaroy/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android31 --sysroot=/Users/kausheyaroy/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dchatapp_EXPORTS -I/Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/includes -I/Users/kausheyaroy/Downloads/qairt/2.39.0.250926/include/Genie -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles/chatapp.dir/PromptHandler.cpp.o -c /Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/PromptHandler.cpp",
+  "file": "/Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/PromptHandler.cpp"
+},
+{
+  "directory": "/Users/kausheyaroy/Downloads/quic_android/ChatApp/.cxx/Debug/51n5h1p1/arm64-v8a",
+  "command": "/Users/kausheyaroy/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android31 --sysroot=/Users/kausheyaroy/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dchatapp_EXPORTS -I/Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/includes -I/Users/kausheyaroy/Downloads/qairt/2.39.0.250926/include/Genie -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles/chatapp.dir/GenieWrapper.cpp.o -c /Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/GenieWrapper.cpp",
+  "file": "/Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/GenieWrapper.cpp"
+},
+{
+  "directory": "/Users/kausheyaroy/Downloads/quic_android/ChatApp/.cxx/Debug/51n5h1p1/arm64-v8a",
+  "command": "/Users/kausheyaroy/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android31 --sysroot=/Users/kausheyaroy/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dchatapp_EXPORTS -I/Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/includes -I/Users/kausheyaroy/Downloads/qairt/2.39.0.250926/include/Genie -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles/chatapp.dir/GenieLib.cpp.o -c /Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/GenieLib.cpp",
+  "file": "/Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/GenieLib.cpp"
+}
+]

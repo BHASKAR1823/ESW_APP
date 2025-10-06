@@ -1,0 +1,29 @@
+{
+  "buildFiles": [
+    "/Users/kausheyaroy/Downloads/quic_android/ChatApp/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/kausheyaroy/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/kausheyaroy/Downloads/quic_android/ChatApp/.cxx/Debug/51n5h1p1/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/kausheyaroy/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/kausheyaroy/Downloads/quic_android/ChatApp/.cxx/Debug/51n5h1p1/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "chatapp::@6890427a1f51a3e7e1df": {
+      "artifactName": "chatapp",
+      "abi": "arm64-v8a",
+      "output": "/Users/kausheyaroy/Downloads/quic_android/ChatApp/build/intermediates/cxx/Debug/51n5h1p1/obj/arm64-v8a/libchatapp.so",
+      "runtimeFiles": [
+        "/Users/kausheyaroy/Downloads/qairt/2.39.0.250926/lib/aarch64-android/libGenie.so"
+      ]
+    }
+  }
+}
